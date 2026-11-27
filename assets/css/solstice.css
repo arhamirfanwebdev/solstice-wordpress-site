@@ -1,0 +1,22 @@
+:root {
+  --solstice-forest: #071a15;
+  --solstice-gold: #fbbf24;
+  --solstice-sand: #f8fafc;
+}
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  color: #0f172a;
+  background: var(--solstice-sand);
+}
+.solstice-hero {
+  background: linear-gradient(145deg, #071a15 0%, #0d2922 100%);
+  color: #ffffff;
+  padding: 5rem 2rem;
+}
+.solstice-btn-gold {
+  background: var(--solstice-gold);
+  color: var(--solstice-forest);
+  font-weight: 800;
+  border-radius: 8px;
+  padding: 12px 24px;
+}
